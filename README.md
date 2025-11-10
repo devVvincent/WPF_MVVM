@@ -1,4 +1,4 @@
-# WpfApp3 --- Application WPF MVVM
+# Application WPF MVVM
 
 ## Description
 
