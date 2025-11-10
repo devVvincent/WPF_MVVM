@@ -1,0 +1,21 @@
+# Build results
+**/bin/
+**/obj/
+
+# Visual Studio / IDE files
+*.user
+*.suo
+.vs/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Entity Framework migrations designer files (optionnel)
+Migrations/*.Designer.cs
+
+# Local database files
+*.mdf
+*.ldf
+*.sqlite
+*.db

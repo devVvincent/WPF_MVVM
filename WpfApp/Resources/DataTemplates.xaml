@@ -1,0 +1,13 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:viewModels="clr-namespace:WpfApp3.ViewsModels.Ucs"
+                    xmlns:views="clr-namespace:WpfApp3.Views.UCs">
+
+    <DataTemplate DataType="{x:Type viewModels:UcPersonViewModel}">
+        <views:UcPerson />
+    </DataTemplate>
+	<DataTemplate DataType="{x:Type viewModels:UcEditPersonViewModel}">
+		<views:UcEditPerson />
+	</DataTemplate>
+
+</ResourceDictionary>
